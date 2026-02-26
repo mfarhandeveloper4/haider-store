@@ -1,0 +1,1 @@
+{"hosting":{"public":"build/web","ignore":["firebase.json","**/.*","**/node_modules/**"],"rewrites":[{"source":"**","destination":"/index.html"}]},"flutter":{"platforms":{"dart":{"lib/firebase_options.dart":{"projectId":"haider-store-5eaad","configurations":{"web":"1:1071411775086:web:0aeb4027ffc839494e887f","windows":"1:1071411775086:web:4b74176b755821d84e887f"}}}}}}

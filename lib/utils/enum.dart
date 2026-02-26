@@ -1,0 +1,1 @@
+enum BarcodeType { Code128, Code39, CodeEAN13, CodeUPCA }
